@@ -1,26 +1,26 @@
 {
-  "finished_at": "2026-12-07T06:37:11+00:00",
-  "window_start": "2026-11-30",
-  "window_end": "2026-12-07",
-  "reported_by_ted": 125,
-  "received": 125,
-  "valid": 125,
+  "finished_at": "2026-12-08T06:18:24+00:00",
+  "window_start": "2026-12-01",
+  "window_end": "2026-12-08",
+  "reported_by_ted": 117,
+  "received": 117,
+  "valid": 117,
   "quarantined": 0,
-  "added": 21,
+  "added": 19,
   "changed": 0,
-  "total_in_dataset": 4473,
+  "total_in_dataset": 4492,
   "field_coverage": {
     "publication-number": 1.0,
     "publication-date": 1.0,
     "form-type": 1.0,
     "notice-type": 1.0,
-    "procedure-type": 0.84,
+    "procedure-type": 0.923,
     "notice-title": 1.0,
     "buyer-name": 1.0,
     "buyer-country": 1.0,
     "classification-cpv": 1.0,
-    "winner-name": 0.4,
-    "total-value": 0.624,
-    "total-value-cur": 0.664
+    "winner-name": 0.419,
+    "total-value": 0.718,
+    "total-value-cur": 0.735
   }
 }

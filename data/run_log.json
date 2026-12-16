@@ -1,12 +1,12 @@
 {
-  "finished_at": "2026-12-16T01:18:20+00:00",
+  "finished_at": "2026-12-16T16:02:52+00:00",
   "window_start": "2026-12-09",
   "window_end": "2026-12-16",
   "reported_by_ted": 90,
   "received": 90,
   "valid": 90,
   "quarantined": 0,
-  "added": 27,
+  "added": 0,
   "changed": 0,
   "total_in_dataset": 4582,
   "field_coverage": {
